@@ -1,0 +1,22 @@
+[tool.poetry]
+name = "fastapi-secure-news"
+version = "0.1.0"
+description = "A secure FastAPI application serving crawled Hacker News data."
+authors = ["Your Name <your.email@example.com>"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "^3.10"
+fastapi = "^0.104.1"
+uvicorn = "^0.24.0.post1"
+sqlalchemy = "^2.0.23"
+pydantic = "^2.5.2"
+python-jose = {extras = ["cryptography"], version = "^3.3.0"}
+passlib = {extras = ["bcrypt==4.3.0"], version = "^1.7.4"}
+python-multipart = "^0.0.6"
+beautifulsoup4 = "^4.12.2"
+requests = "^2.31.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
